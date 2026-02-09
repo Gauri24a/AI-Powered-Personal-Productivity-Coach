@@ -21,24 +21,22 @@ The system analyzes user inputs related to tasks and schedules, applies AI logic
 1. Clone the repository
    ```bash
    git clone https://github.com/Gauri24a/AI-Powered-Personal-Productivity-Coach.git
-Navigate to the project directory
+   
+2. Navigate to the project directory
+   cd AI-Powered-Personal-Productivity-Coach
 
-cd AI-Powered-Personal-Productivity-Coach
-Install dependencies
+3.Install dependencies
+   pip install -r requirements.txt
+   
+4.Run the project
+   python app.py
 
-pip install -r requirements.txt
-Run the project
-
-python app.py
-Future Improvements
-Advanced ML models for personalization
-
-Mobile application support
-
-Analytics dashboard
+5.Future Improvements
+   -Advanced ML models for personalization
+   -Mobile application support
+   -Analytics dashboard
 
 Author
 Gauri Agarwal
-
 
 ---
